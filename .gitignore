@@ -1,0 +1,4 @@
+# Compiled files
+*.o
+*.exe
+week[0-9]
