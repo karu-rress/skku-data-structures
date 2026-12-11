@@ -1,29 +1,79 @@
 # [SKKU] Data Structures
+<!-- Overview -->
+This repository contains the **[SWE2015] Data Structures** course at Sungkyunkwan University in Fall 2026.
 
-<table>
-  <tr>
-    <th colspan="4">자료구조개론 과목 정보</th>
-  </tr>
-  <tr>
-    <td><b>개설대학</b></td><td>소프트웨어융합대학</td>
-    <td><b>개설학과</b></td><td>소프트웨어학과</td>
-  </tr>
-  <tr>
-    <td><b>학수번호</b></td><td>SWE2015</td>
-    <td><b>대상학년</b></td><td>1학년</td>
-  </tr>
-  <tr>
-    <td><b>이수구분</b></td><td>전공코어</td>
-    <td><b>국제어수업</b></td><td>-</td>
-  </tr>
-  <tr>
-    <td><b>학점</b></td><td>3학점</td>
-    <td><b>시수</b></td><td>3시간</td>
-  </tr>
-    <th colspan="4">이수 내역</th>
-  </tr>
-  <tr>
-    <td><b>이수학기</b></td><td>3-1</td>
-    <td><b>취득평점</b></td><td>-</td>
-  </tr>
-</table>
+<!-- ## Features : for project-based repository -->
+
+## Course Information
+
+| Field | Details |
+|---|---|
+| **Course Title** | **Data Structures**<br>자료구조개론 |
+| **Institution** | Sungkyunkwan University |
+| **Department** | Dept. of Computer Science and Engineering |
+| **Semester** | Fall 2026 |
+| **Grade** |  |
+
+## Assignments
+<!--
+| Assignment | Topic | Description |
+|---|---|---|
+| [Assignment 1](./assignment-1/) | Measure Execution Time | Measure the execution time of Java methods |
+| [Assignment 2](./assignment-2/) | Java and C-style Programming | Compare Java programs with C-style implementations |
+| [Assignment 3](./assignment-3/) | Picture Search CLI | Picture/Stuff Search Program |
+| [Assignment 4](./assignment-4/) | Generic ArrayList | Implement array-list data structures, including a generic `MyArrayList<E>`. |
+| [Assignment 5](./assignment-5/) | Picture Search GUI | Develop a graphical user interface for the Picture Search application. |
+| [Assignment 6](./assignment-6/) | Picture Search Application | Integrate event handling and application functionality into the Picture Search GUI. |
+| [Final](./final/) | Refactored Picture Search | Refactor the Picture Search application with targeted code-structure improvements. |
+
+Each assignment directory contains its own source code and README with project-specific details and instructions.
+-->
+## Requirements
+<!--
+- JDK 21
+- Java Swing (for GUI-based assignments, included in the JDK)
+-->
+## Getting Started
+
+<!-- for subject-based, specific installation method should be post on internal README files 
+1. Clone this repository.
+2. Navigate to the directory of the assignment you want to explore.
+3. Configure JDK 21 in your development environment.
+4. Follow the instructions in that directory's README to compile and run the project.
+-->
+
+<!-- ## Usage -->
+<!-- for subject-based repo, use ### to designate a program -->
+
+## Project Structure
+<!--
+```
+.
+├── assets/
+├── assignment-1/
+├── assignment-2/
+├── assignment-3/
+├── assignment-4/
+├── assignment-5/
+├── assignment-6/
+├── final/
+└── README.md
+```
+- `assignment-1/` – Java execution-time measurement
+- `assignment-2/` – Java and C-style programming comparison
+- `assignment-3/` – Command-line Picture Search application
+- `assignment-4/` – Array-list implementations and generic programming
+- `assignment-5/` – Picture Search GUI
+- `assignment-6/` – Picture Search application with event handling
+- `final/` – Refactored version of the Picture Search application
+- `assets/` – Repository-level images and other documentation assets
+-->
+## Architecture
+
+<!-- ## Implementation Details --> <!-- Algorithms, Design decisions, why implemented in such way... -->
+
+<!-- ## Documentation -->
+
+<!-- ## Licnese -->
+
+<!-- ## Acknowledgements : libraries used, references, etc -->
