@@ -1,10 +1,11 @@
-#include "ListStack.h"
+#include "list_stack.h"
 
+#include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
 
 Stack *create() {
-    Stack *s = (Stack *)malloc(sizeof(Stack));
+    Stack *s = malloc(sizeof(*s));
     s->top = NULL;
 
     return s;
@@ -15,7 +16,7 @@ bool isEmpty(Stack *s) {
 }
 
 void push(Stack *s, int x) {
-    Node *newNode = (Node *)malloc(sizeof(Node));
+    Node *newNode = malloc(sizeof(*newNode));
     newNode->data = x;
     newNode->next = s->top; // current node's next: old top
 

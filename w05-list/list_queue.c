@@ -1,12 +1,14 @@
-#include "ListQueue.h"
+#include "list_queue.h"
 
+#include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
 
 Queue *create() {
-    Queue *q = (Queue *)malloc(sizeof(Queue));
+    Queue *q = malloc(sizeof(*q));
     q->front = NULL;
     q->rear = NULL;
+
     return q;
 }
 
@@ -15,7 +17,7 @@ bool isEmpty(Queue *q) {
 }
 
 void enqueue(Queue *q, int x) {
-    Node *newNode = (Node *)malloc(sizeof(Node));
+    Node *newNode = malloc(sizeof(*newNode));
     newNode->data = x;
     newNode->next = NULL;
 
