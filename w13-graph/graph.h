@@ -12,13 +12,12 @@ typedef struct {
 } Graph;
 
 Graph *create();
-
 void insertNode(Graph *graph, char data);
-
 void insertEdge(Graph *graph, int from, int to);
-
 void deleteNode(Graph *graph, int nodeIdx);
-
 void deleteEdge(Graph *graph, int from, int to);
+
+int dfs(Graph *graph, int startNode, int targetValue);
+int bfs(Graph *graph, int startNode, int targetValue);
 
 #endif
