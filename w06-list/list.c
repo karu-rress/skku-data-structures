@@ -1,17 +1,18 @@
 #include <assert.h>
 #include <stdlib.h>
 
-#include "List.h"
+#include "list.h"
 
 List *create() {
-    List *list = (List *)malloc(sizeof(List));
+    List *list = malloc(sizeof(*list));
     list->head = NULL;
     list->size = 0;
+
     return list;
 }
 
 List *append(List *list, int data) {
-    Node *node = (Node *)malloc(sizeof(Node));
+    Node *node = malloc(sizeof(*node));
     node->data = data;
     node->next = NULL;
     if (list->head == NULL) {
@@ -28,7 +29,7 @@ List *append(List *list, int data) {
 }
 
 List *insert(List *list, int index, int data) {
-    Node *node = (Node *)malloc(sizeof(Node));
+    Node *node = malloc(sizeof(*node));
     node->data = data;
     if (index == 0) {
         node->next = list->head;

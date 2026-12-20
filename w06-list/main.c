@@ -1,7 +1,7 @@
 #include <stdbool.h>
 #include <stdio.h>
 
-#include "List.h"
+#include "list.h"
 
 int main() {
     List *list = create();
