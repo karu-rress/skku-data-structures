@@ -1,4 +1,4 @@
-#include "HashTable.h"
+#include "hash_table.h"
 
 int hash(int x) {
     return x % M;
