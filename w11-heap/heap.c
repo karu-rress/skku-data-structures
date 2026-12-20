@@ -1,4 +1,4 @@
-#include "Heap.h"
+#include "heap.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -6,14 +6,14 @@
 Heap *create() {
     Heap *heap = malloc(sizeof(*heap));
     heap->size = 0;
-    heap->capacity = 100;
-    heap->arr = malloc(sizeof(int) * heap->capacity);
+    heap->capacity = MAX;
+    heap->arr = calloc(heap->capacity, sizeof(*heap->arr));
     return heap;
 }
 
 void insert(Heap *heap, int value) {
     if (heap->size >= heap->capacity) {
-        printf("Error: Heap is full!\n");
+        fprintf(stderr, "Error: Heap is full!\n");
         return;
     }
 
@@ -24,7 +24,7 @@ void insert(Heap *heap, int value) {
 
 int deleteRoot(Heap *heap) {
     if (heap->size <= 0) {
-        printf("Error: Heap is empty!\n");
+        fprintf(stderr, "Error: Heap is empty!\n");
         return -1;
     }
 
