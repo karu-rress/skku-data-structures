@@ -1,10 +1,10 @@
-#ifndef _BST_H_
-#define _BST_H_
+#ifndef _AVL_H_
+#define _AVL_H_
 
 typedef struct Node {
     int key;
-    struct Node* left;
-    struct Node* right;
+    struct Node *left;
+    struct Node *right;
 } Node;
 
 Node *create();
@@ -16,6 +16,7 @@ Node *balancing(Node *root);
 void traversal(Node *root);
 int height(Node *root);
 int getBalance(Node *root);
+void destroy(Node *root);
 
 Node *rotateRight(Node *root);
 Node *rotateLeft(Node *root);

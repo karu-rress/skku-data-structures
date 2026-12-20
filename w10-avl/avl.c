@@ -1,4 +1,4 @@
-#include "Avl.h"
+#include "avl.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -9,7 +9,7 @@ Node *create() {
 
 Node *insert(Node *root, int key) {
     if (root == NULL) {
-        root = (Node *)malloc(sizeof(Node));
+        root = malloc(sizeof(*root));
         root->key = key;
         root->left = NULL;
         root->right = NULL;
@@ -96,6 +96,7 @@ void traversal(Node *root) {
         traversal(root->right);
     }
 }
+
 int height(Node *root) {
     if (root == NULL)
         return 0;
@@ -116,6 +117,14 @@ int getBalance(Node *root) {
     return height(root->left) - height(root->right);
 }
 
+void destroy(Node *root) {
+    if (root != NULL) {
+        destroy(root->left);
+        destroy(root->right);
+        free(root);
+    }
+}
+
 Node *rotateRight(Node *root) {
     Node *node1 = root->left;
     Node *node2 = node1->right;
@@ -132,29 +141,4 @@ Node *rotateLeft(Node *root) {
     node1->left = root;
     root->right = node2;
     return node1;
-}
-
-int main() {
-    Node *root = create();
-
-    for (int i = 0; i < 8; i++) {
-        root = insert(root, i * 10);
-        printf("Height : %d\n", height(root));
-    }
-
-    Node *node = search(root, 70);
-    if (node == NULL)
-        printf("Node not found\n");
-    else
-        printf("Node found: %d\n", node->key);
-    return 0;
-
-    printf("Traversal: ");
-    traversal(root);
-    printf("\n");
-
-    for (int i = 0; i < 8; i++) {
-        root = deleteNode(root, i * 10);
-        printf("Height : %d\n", height(root));
-    }
 }
