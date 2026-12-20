@@ -11,12 +11,12 @@ typedef struct {
     int capacity;
 } Stack;
 
-Stack *create();
+Stack *createStack();
 void push(Stack *s, int item);
 int pop(Stack *s);
 int peek(Stack *s);
-bool isEmpty(Stack *s);
-bool isFull(Stack *s);
-void destroy(Stack *s);
+bool isEmptyStack(Stack *s);
+bool isFullStack(Stack *s);
+void destroyStack(Stack *s);
 
 #endif
